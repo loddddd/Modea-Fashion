@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modea Fashion</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="navbar">
+<a href="#profil">Profil</a>
+<a href="#produk">Produk</a>
+<a href="#kontak">Kontak</a>
+</nav>
+
+<div class="hero">
+<div class="hero-content">
+<img src="logo.JPEG" alt="Logo Modea Fashion">
+<h1>Modea Fashion</h1>
+<p>Effortless Style for Every Woman.</p>
+<a href="#produk">Lihat Koleksi</a>
+</div>
+</div>
+
+<section id="profil">
+<h2>Tentang Modea Fashion</h2>
+
+<p style="margin-top:15px;">
+Modea Fashion adalah UMKM di bidang fashion wanita yang menghadirkan vest dan atasan bergaya Korean style dengan desain simpel, elegan, dan timeless.
+</p>
+
+<p style="margin-top:15px;">
+Kami percaya bahwa tampilan yang minimalis tetap bisa memberikan kesan yang kuat dan berkelas. Setiap produk dirancang agar mudah dipadupadankan untuk berbagai kesempatan, mulai dari kegiatan sehari-hari, kuliah, kerja, hingga acara semi-formal.
+</p>
+
+<p style="margin-top:15px;">
+Dengan bahan berkualitas, potongan rapi, dan harga terjangkau, Modea Fashion berkomitmen membantu setiap wanita tampil percaya diri dengan gaya yang effortless namun tetap stylish.
+</p>
+</section>
+
+<section id="produk">
+<h2>Koleksi Vest</h2>
+
+<div class="menu-grid">
+
+<div class="card">
+<img src="white.jpg" alt="White Vest">
+<div class="card-content">
+<h3>White Vest – Rp70.000</h3>
+<p>Clean dan minimalis. Memberikan kesan fresh dan mudah dipadukan untuk gaya formal maupun santai.</p>
+<p class="stock" id="stock-WhiteVest">Stok: 10</p>
+
+<div class="size-options">
+<button onclick="selectSize(this,'White Vest','Standar')">Standar</button>
+<button onclick="selectSize(this,'White Vest','Jumbo')">Jumbo</button>
+</div>
+
+<button class="add-cart" onclick="addToCart('White Vest')">+</button>
+</div>
+</div>
+
+<div class="card">
+<img src="darkgrey.jpg" alt="Dark Grey Vest">
+<div class="card-content">
+<h3>Dark Grey Vest – Rp70.000</h3>
+<p>Kesan modern dan profesional. Cocok untuk tampilan semi-formal yang tegas namun tetap elegan.</p>
+<p class="stock" id="stock-DarkGreyVest">Stok: 8</p>
+
+<div class="size-options">
+<button onclick="selectSize(this,'Dark Grey Vest','Standar')">Standar</button>
+<button onclick="selectSize(this,'Dark Grey Vest','Jumbo')">Jumbo</button>
+</div>
+
+<button class="add-cart" onclick="addToCart('Dark Grey Vest')">+</button>
+</div>
+</div>
+
+<div class="card">
+<img src="beige.jpg" alt="Beige Vest">
+<div class="card-content">
+<h3>Beige Vest – Rp70.000</h3>
+<p>Nuansa hangat dan soft. Pas untuk Korean look yang effortless dan stylish untuk daily wear.</p>
+<p class="stock" id="stock-BeigeVest">Stok: 6</p>
+
+<div class="size-options">
+<button onclick="selectSize(this,'Beige Vest','Standar')">Standar</button>
+<button onclick="selectSize(this,'Beige Vest','Jumbo')">Jumbo</button>
+</div>
+
+<button class="add-cart" onclick="addToCart('Beige Vest')">+</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="size-guide">
+<h2>Detail Produk & Size Guide</h2>
+
+<div class="accordion">
+
+<button class="accordion-btn">Spesifikasi Produk</button>
+<div class="accordion-content">
+<ul class="detail-list">
+<li><strong>Bahan:</strong> Premium Semi Wool (tebal, halus, tidak menerawang)</li>
+<li><strong>Tekstur:</strong> Jatuh & tidak kaku</li>
+<li><strong>Model:</strong> Slim-fit Korean style</li>
+<li><strong>Leher:</strong> V-Neck</li>
+<li><strong>Kancing:</strong> Classy warna senada</li>
+<li><strong>Tali Belakang:</strong> Adjustable</li>
+<li><strong>Panjang:</strong> 55 cm</li>
+<li><strong>Berat:</strong> ±300 gram</li>
+<li><strong>Perawatan:</strong> Cuci mesin low speed, jangan bleach</li>
+<li><strong>Cocok Untuk:</strong> Kuliah, kerja, semi-formal, daily wear</li>
+</ul>
+</div>
+
+<button class="accordion-btn">Size Chart</button>
+<div class="accordion-content">
+<table class="size-table">
+<tr>
+<th>Ukuran</th>
+<th>Lingkar Dada</th>
+<th>Panjang</th>
+<th>Rekomendasi BB</th>
+</tr>
+<tr>
+<td>Standar</td>
+<td>100 cm</td>
+<td>55 cm</td>
+<td>45 – 63 kg</td>
+</tr>
+<tr>
+<td>Jumbo</td>
+<td>110 cm</td>
+<td>55 cm</td>
+<td>64 – 80 kg</td>
+</tr>
+</table>
+<p class="note">
+*Toleransi ukuran 1–3 cm. Warna bisa sedikit berbeda karena pencahayaan.
+</p>
+</div>
+
+<button class="accordion-btn">Ilustrasi Panduan Ukuran</button>
+<div class="accordion-content">
+<div class="size-illustration">
+<div class="body-graphic">
+<div class="size-standard">Standar<br>LD 100<br>45–63 kg</div>
+<div class="size-jumbo">Jumbo<br>LD 110<br>64–80 kg</div>
+</div>
+<div class="guide-text">
+<p><strong>Cara memilih size:</strong></p>
+<ul>
+<li>Gunakan lingkar dada sebagai patokan utama.</li>
+<li>Jika ingin fit look → pilih sesuai berat badan.</li>
+<li>Jika ingin layering / loose → naikkan 1 size.</li>
+</ul>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="kontak">
+<h2>Kontak</h2>
+<p><strong>Tiktok:</strong> @modea.fashion</p>
+<p><strong>WhatsApp:</strong>+6285691011096</p>
+</section>
+
+<footer>
+<p>© 2026 Modea Fashion</p>
+<p>Dibuat oleh: Laudya Kusuma Kirana</p>
+</footer>
+
+<div class="cart-toggle" onclick="toggleCart()">
+🛒 <span id="cartCount">0</span>
+</div>
+
+<div class="cart-box" id="cartBox">
+<h3>Keranjang 🛒</h3>
+<ul id="cartItems"></ul>
+<p id="totalHarga">Total: Rp0</p>
+<button class="checkout-btn" onclick="checkout()">Checkout</button>
+</div>
+
+<div class="toast" id="toast">Ditambahkan ke keranjang 🤎</div>
+
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+const harga = 70000;
+
+let stock = {
+"White Vest":10,
+"Dark Grey Vest":8,
+"Beige Vest":6
+};
+
+let selectedSizes = {};
+
+function selectSize(button, product, size){
+const buttons = button.parentElement.querySelectorAll("button");
+buttons.forEach(btn => btn.classList.remove("active"));
+button.classList.add("active");
+selectedSizes[product] = size;
+}
+
+function addToCart(product){
+if(!selectedSizes[product]){
+alert("Pilih ukuran dulu ya 🤎");
+return;
+}
+if(stock[product] <= 0){
+alert("Stok habis 😭");
+return;
+}
+
+stock[product]--;
+cart.push(product + " (" + selectedSizes[product] + ")");
+localStorage.setItem("cart", JSON.stringify(cart));
+
+updateStockUI(product);
+renderCart();
+showToast();
+animateCart();
+}
+
+function removeItem(index){
+cart.splice(index,1);
+localStorage.setItem("cart", JSON.stringify(cart));
+renderCart();
+}
+
+function renderCart(){
+const list = document.getElementById("cartItems");
+const totalText = document.getElementById("totalHarga");
+const count = document.getElementById("cartCount");
+
+list.innerHTML = "";
+
+cart.forEach((item,index)=>{
+let li = document.createElement("li");
+li.innerHTML = item + " – Rp70.000 <span class='remove' onclick='removeItem("+index+")'>❌</span>";
+list.appendChild(li);
+});
+
+let total = cart.length * harga;
+totalText.textContent = "Total: Rp" + total.toLocaleString("id-ID");
+count.textContent = cart.length;
+}
+
+function toggleCart(){
+document.getElementById("cartBox").classList.toggle("active");
+}
+
+function checkout(){
+if(cart.length === 0){
+alert("Keranjang masih kosong!");
+return;
+}
+window.open("https://vt.tokopedia.com/t/ZS9emwBgS75Xg-4ZMQQ/","_blank");
+}
+
+function showToast(){
+const toast = document.getElementById("toast");
+toast.classList.add("show");
+setTimeout(()=>toast.classList.remove("show"),2000);
+}
+
+function animateCart(){
+const cartIcon = document.querySelector(".cart-toggle");
+cartIcon.classList.add("bounce");
+setTimeout(()=>cartIcon.classList.remove("bounce"),500);
+}
+
+function updateStockUI(product){
+let idMap = {
+"White Vest":"stock-WhiteVest",
+"Dark Grey Vest":"stock-DarkGreyVest",
+"Beige Vest":"stock-BeigeVest"
+};
+
+const stockElement = document.getElementById(idMap[product]);
+if(!stockElement) return;
+
+stockElement.textContent = stock[product] > 0 ? "Stok: " + stock[product] : "Stok: Habis";
+}
+
+renderCart();
+
+document.querySelectorAll(".accordion-btn").forEach(btn=>{
+btn.addEventListener("click",function(){
+
+document.querySelectorAll(".accordion-content").forEach(content=>{
+if(content !== this.nextElementSibling){
+content.style.maxHeight = null;
+content.classList.remove("open");
+}
+});
+
+const content = this.nextElementSibling;
+
+if(content.classList.contains("open")){
+content.style.maxHeight = null;
+content.classList.remove("open");
+} else {
+content.classList.add("open");
+content.style.maxHeight = content.scrollHeight + "px";
+}
+});
+});
+</script>
+
+</body>
+</html>
